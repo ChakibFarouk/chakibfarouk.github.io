@@ -31,6 +31,6 @@ footer{border-top:1px solid var(--bd);text-align:center;padding:2rem;color:var(-
 <section id="contacto"><h2>Contacto</h2><div class="ct"><div><p class="mu" style="margin-bottom:1rem">¿Tienes un proyecto o una idea? Escríbeme y te respondo lo antes posible.</p>
 <p><a href="mailto:chakib.farouk@gmail.com">chakib.farouk@gmail.com</a></p><p style="margin-top:.5rem"><a href="https://github.com/chakibfarouk" target="_blank" rel="noopener">github.com/chakibfarouk</a></p></div>
 <form id="f"><input class="field" name="n" placeholder="Tu nombre" required aria-label="Nombre"><textarea class="field" name="m" placeholder="Tu mensaje" required aria-label="Mensaje"></textarea><button class="btn">Enviar mensaje</button></form></div></section>
-<footer>© 2026 Chakib Farouk</footer>
+<footer>© 2026 Chakib Farouk · <a href="privacidad.html">Política de privacidad</a> · <a href="#" onclick="configurarCookies();return false">Configurar cookies</a></footer>
 <script>document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);location.href='mailto:chakib.farouk@gmail.com?subject='+encodeURIComponent('Contacto desde el portfolio – '+d.get('n'))+'&body='+encodeURIComponent(d.get('m'))}</script>
 </body></html>
