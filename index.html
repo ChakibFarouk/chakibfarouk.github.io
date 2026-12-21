@@ -1,0 +1,36 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chakib Farouk · Desarrollador de software</title><link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet"><link rel="stylesheet" href="estilo.css"><script src="tema.js"></script>
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--bd)}
+nav .in{max-width:1040px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:.8rem 1.2rem}
+nav ul{display:flex;gap:1.2rem;list-style:none;padding:0;align-items:center}nav ul a{color:var(--tx);text-decoration:none;font-size:.95rem}
+.logo{font-weight:700;color:var(--tx);text-decoration:none}
+section{max-width:1040px;margin:auto;padding:4.5rem 1.2rem}
+.hero{padding-top:6rem}.hero h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.05;max-width:14ch}
+.hero p{font-size:1.15rem;max-width:52ch;margin:1.2rem 0 2rem}.tag{color:var(--ac);font-weight:600;margin-bottom:1rem}
+h2{font-size:1.9rem;letter-spacing:-.02em;margin-bottom:1.6rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.2rem}
+.pj{display:flex;flex-direction:column;gap:.7rem}.pj .num{font-size:.8rem;color:var(--mu);font-weight:600}
+.pj h3{font-size:1.2rem}.pj .row{margin-top:auto;padding-top:.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}.chip{background:var(--ac2);color:var(--ac);padding:.3rem .75rem;border-radius:999px;font-size:.85rem;font-weight:500}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:2rem}form{display:grid;gap:.8rem}textarea.field{min-height:120px;resize:vertical}
+footer{border-top:1px solid var(--bd);text-align:center;padding:2rem;color:var(--mu);font-size:.9rem}
+@media(max-width:720px){nav ul li:not(:last-child){display:none}.ct{grid-template-columns:1fr}section{padding:3rem 1.2rem}}
+</style></head><body>
+<nav><div class="in"><a class="logo" href="#">Chakib Farouk</a><ul><li><a href="#sobre">Sobre mí</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#skills">Skills</a></li><li><a href="#contacto">Contacto</a></li><li><button class="icon" data-toggle-theme></button></li></ul></div></nav>
+<section class="hero"><p class="tag">Desarrollador de software · Valladolid</p><h1>Construyo apps web útiles y sencillas.</h1>
+<p class="mu">Me gusta convertir problemas del día a día en herramientas claras: desde webs de datos en tiempo real hasta plataformas para negocios.</p>
+<div class="row"><a class="btn" href="#proyectos">Ver proyectos</a><a class="btn sec" href="#contacto">Contactar</a></div></section>
+<section id="sobre"><h2>Sobre mí</h2><div class="card"><p>Soy Chakib, desarrollador de software en Valladolid. Además de programar, llevo un negocio de distribución de alimentación, así que conozco de primera mano lo que necesita una empresa real de su software: que sea rápido, fácil de usar y que resuelva un problema concreto. Ahora trabajo en webs de información deportiva y en herramientas de gestión para negocios.</p></div></section>
+<section id="proyectos"><h2>Proyectos</h2><div class="grid">
+<article class="card pj"><span class="num">01</span><h3>Lista de tareas</h3><p class="mu">Añade, completa, filtra y borra tareas. Se guardan en el navegador para no perder nada al recargar.</p><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">localStorage</span></div><div class="row"><a class="btn" href="https://chakibfarouk.github.io/lista-tareas/">Demo</a><a class="btn sec" href="https://github.com/ChakibFarouk/lista-tareas" target="_blank" rel="noopener">Código</a></div></article>
+<article class="card pj"><span class="num">02</span><h3>App del tiempo</h3><p class="mu">Busca cualquier ciudad y consulta el tiempo actual y la previsión de 5 días con datos reales de Open-Meteo.</p><div class="chips"><span class="chip">JavaScript</span><span class="chip">Fetch API</span><span class="chip">API REST</span></div><div class="row"><a class="btn" href="https://chakibfarouk.github.io/app-tiempo/">Demo</a><a class="btn sec" href="https://github.com/ChakibFarouk/app-tiempo" target="_blank" rel="noopener">Código</a></div></article>
+<article class="card pj"><span class="num">03</span><h3>Rastreador de gastos</h3><p class="mu">Registra ingresos y gastos por categoría, consulta tu balance y visualiza en qué se va el dinero con un gráfico.</p><div class="chips"><span class="chip">JavaScript</span><span class="chip">Chart.js</span><span class="chip">localStorage</span></div><div class="row"><a class="btn" href="https://chakibfarouk.github.io/rastreador-gastos/">Demo</a><a class="btn sec" href="https://github.com/ChakibFarouk/rastreador-gastos" target="_blank" rel="noopener">Código</a></div></article>
+</div></section>
+<section id="skills"><h2>Skills</h2><div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">APIs REST</span><span class="chip">Diseño responsive</span><span class="chip">Git y GitHub</span><span class="chip">Chart.js</span><span class="chip">SEO básico</span></div></section>
+<section id="contacto"><h2>Contacto</h2><div class="ct"><div><p class="mu" style="margin-bottom:1rem">¿Tienes un proyecto o una idea? Escríbeme y te respondo lo antes posible.</p>
+<p><a href="mailto:chakib.farouk@gmail.com">chakib.farouk@gmail.com</a></p><p style="margin-top:.5rem"><a href="https://github.com/chakibfarouk" target="_blank" rel="noopener">github.com/chakibfarouk</a></p></div>
+<form id="f"><input class="field" name="n" placeholder="Tu nombre" required aria-label="Nombre"><textarea class="field" name="m" placeholder="Tu mensaje" required aria-label="Mensaje"></textarea><button class="btn">Enviar mensaje</button></form></div></section>
+<footer>© 2026 Chakib Farouk</footer>
+<script>document.getElementById('f').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);location.href='mailto:chakib.farouk@gmail.com?subject='+encodeURIComponent('Contacto desde el portfolio – '+d.get('n'))+'&body='+encodeURIComponent(d.get('m'))}</script>
+</body></html>
